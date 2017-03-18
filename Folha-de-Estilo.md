@@ -1,17 +1,28 @@
+------------------------------------
+
+| Versão | Data | Editor | Motivo da Edição |
+| ------ | ---- | ------ | ---------------- |
+| 1.0 | 18/03/2017 | Matheus Joranhezon | Criando a folha de estilo |
+
+------------------------------------
+
 ## 1. Introdução
 
   Este documento tem como objetivo definir uma folha de estilo a ser usada pelos desenvolvedores do software _Organizaê_, de maneira a definir um padrão a ser utilizado no código. Voltado para o frontend da aplicação, este documento irá definir padrões a serem utilizados em arquivos **Typescript**.
 
 ## 2. Padrões de Estilo
 
-## 2.1 Padrões gerais
+## 2.1 Padrões Gerais
 
-  Foi definido por meio de discussão do grupo na [reunião](https://github.com/tecprog12017/Organizae-Frontend/wiki/Ata-de-Reuniao-17-03-2017) do dia 17 de março de 2017 que os seguintes padrões seriam utilizados:
+  Foi definido por meio de discussão do grupo na [reunião](https://github.com/tecprog12017/Organizae-Frontend/wiki/Ata-de-Reuniao-17-03-2017) do dia 17 de março de 2017 que os seguintes padrões seriam utilizados, sendo eles em typescript ou em javascript:
 
 * **2.1.1** Dois espaços para identação;
 * **2.1.2** Na identação de funções deve se abrir as chaves após um espaço em branco dos parenteses, além de um espaço em branco entre o nome da função e os parenteses;
 * **2.1.3** Deve se utilizar uma linha em branco para separação de cada método;
 * **2.1.4** Deve se comentar o método uma linha antes de sua declaração.
+* **2.1.5** Deve se utilizar lower camel case para nomes de variáveis e métodos.
+* **2.1.6** Deve se utilizar upper camel case para nomes de classes.
+* **2.1.7** Utilização do sufixo const para variáveis em que o valor será constante durante todo o ciclo da aplicação.
 
 ## 2.2 Padrões de Typescrpit
 
@@ -47,5 +58,25 @@
 * **2.2.10** Utilização do mesmo nome de arquivos para o arquivo teste, apenas adicionando o sufixo spec antes após o nome do arquivo.
   - Exemplo: O arquivo student.component.ts teria como arquivo de teste student.component.spec.ts.
 
-* **2.2.11** Use o sufixo Module para arquivos que contenham Ng Module. Além disso, para arquivos de rotas deve-se adicionar o sufixo ''-routing''.
+* **2.2.11** Utilização do sufixo module para arquivos que contenham Ng Module. Além disso, para arquivos de rotas deve-se adicionar o sufixo ''-routing''.
   - Exemplo: Arquivo de rotas seria heroes-routing.module.ts e o padrão seria heroes.module.ts.
+
+### Conveções para Pastas
+
+* **2.2.12** Criação de pastas com nomes significativos para as features, em upper camel case.
+  - Exemplo: Para os arquivos referentes ao sistema de login, deve ser criada a pasta Login.
+
+* **2.2.13** Organização de arquivos nas pastas que são referentes a tal funcionalidade.
+  - Exemplo: Os arquivos referentes a login devem pertencer a pasta Login.
+
+* **2.2.14** Todo componente deve ter sua própria pasta, de maneira a organizar e melhorar o entendimento do relacionamento entre arquivos.
+
+### Convenções para Componentes
+
+* **2.2.14** Todo componente deve possuir um selector, de maneira a facilitar a chamada de tal template em outro componente.
+
+* **2.2.15** Todo componente deve possuir um arquivo html com o mesmo nome que ele, de maneira a localizar o estilo que tal componente deve seguir.
+  - Exemplo: O componente hero.component.ts deve possuir um correspondente chamado hero.component.html
+
+* **2.2.16** Todo componente deve possuir um arquivo css com o mesmo nome que ele, de maneira a localizar os detalhes e padrões que tal componente deve seguir.
+  - Exemplo: O componente hero.component.ts deve possuir um correspondente chamado hero.component.css
