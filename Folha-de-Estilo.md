@@ -3,8 +3,14 @@
 | Versão | Data | Editor | Motivo da Edição |
 | ------ | ---- | ------ | ---------------- |
 | 1.0 | 18/03/2017 | Matheus Joranhezon | Criando a folha de estilo |
+| 1.1 | 18/03/2017 | Matheus Joranhezon | Criando sumário para navegação da folha |
 
 ------------------------------------
+
+## Sumário
+
+1. [Introdução](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#1-introdu%C3%A7%C3%A3o)
+2. [Padrões de Estilo](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#2-padr%C3%B5es-de-estilo)
 
 ## 1. Introdução
 
