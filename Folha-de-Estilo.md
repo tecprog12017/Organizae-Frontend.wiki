@@ -4,6 +4,7 @@
 | ------ | ---- | ------ | ---------------- |
 | 1.0 | 18/03/2017 | Matheus Joranhezon | Criando a folha de estilo |
 | 1.1 | 18/03/2017 | Matheus Joranhezon | Criando sumário para navegação da folha |
+| 1.2 | 18/03/2017 | Matheus Joranhezon | Adicionando imagem para exemplo em padrões gerais|
 
 ------------------------------------
 
