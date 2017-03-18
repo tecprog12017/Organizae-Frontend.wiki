@@ -9,8 +9,10 @@
 
 ## Sumário
 
-1. [Introdução](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#1-introdu%C3%A7%C3%A3o)
-2. [Padrões de Estilo](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#2-padr%C3%B5es-de-estilo)
+* 1 [Introdução](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#1-introdu%C3%A7%C3%A3o)
+* 2 [Padrões de Estilo](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#2-padr%C3%B5es-de-estilo)
+  - 2.1 [Padrões Gerais](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#21-padr%C3%B5es-gerais)
+  - 2.2 [Padrões de Typescript](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#22-padr%C3%B5es-de-typescript)
 
 ## 1. Introdução
 
@@ -28,9 +30,11 @@
 * **2.1.4** Deve se comentar o método uma linha antes de sua declaração.
 * **2.1.5** Deve se utilizar lower camel case para nomes de variáveis e métodos.
 * **2.1.6** Deve se utilizar upper camel case para nomes de classes.
-* **2.1.7** Utilização do sufixo const para variáveis em que o valor será constante durante todo o ciclo da aplicação.
+* **2.1.7** Utilização do sufixo _const_ para variáveis em que o valor será constante durante todo o ciclo da aplicação.
 
-## 2.2 Padrões de Typescrpit
+  - Exemplo: [[images/CommentLineExample.png]]
+
+## 2.2 Padrões de Typescript
 
   Foi definido pelos membros do grupo que se utilizaria os padrões para utilização de Typescript sugeridos pelo framework [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html), tendo em vista que é o framework que a equipe utilizará no projeto. Os seguintes padrões devem ser seguidos e respeitados.
 
