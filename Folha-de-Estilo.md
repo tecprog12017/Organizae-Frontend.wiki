@@ -6,6 +6,7 @@
 | 1.1 | 18/03/2017 | Matheus Joranhezon | Criando sumário para navegação da folha |
 | 1.2 | 18/03/2017 | Matheus Joranhezon | Adicionando imagem para exemplo em padrões gerais|
 | 1.3 | 19/03/2017 | Fabíola Malta | Adicionando tópicos de padrões gerais|
+| 1.4 | 19/03/2017 | Renata Souza  | Revisão |
 ------------------------------------
 
 ## Sumário
@@ -17,26 +18,26 @@
 
 ## 1. Introdução
 
-  Este documento tem como objetivo definir uma folha de estilo a ser usada pelos desenvolvedores do software _Organizaê_, de maneira a definir um padrão a ser utilizado no código. Voltado para o frontend da aplicação, este documento irá definir padrões a serem utilizados em arquivos **Typescript**.
+ Este documento tem como objetivo definir uma folha de estilo a ser usada pelos desenvolvedores do software _Organizaê_, de maneira a definir um padrão a ser utilizado no código. Voltado para o frontend da aplicação, este documento irá definir padrões a serem aplicados em arquivos **Typescript**.
 
 ## 2. Padrões de Estilo
 
 ## 2.1 Padrões Gerais
 
-  Foi definido por meio de discussão do grupo na [reunião](https://github.com/tecprog12017/Organizae-Frontend/wiki/Ata-de-Reuniao-17-03-2017) do dia 17 de março de 2017 que os seguintes padrões seriam utilizados, sendo eles em typescript ou em javascript:
+ Foi definido por meio de discussão do grupo na [reunião](https://github.com/tecprog12017/Organizae-Frontend/wiki/Ata-de-Reuniao-17-03-2017) do dia 17 de março de 2017 que os seguintes padrões seriam utilizados, sendo eles em typescript ou em javascript:
 
-* **2.1.1** Dois espaços para identação;
-* **2.1.2** Na identação de funções deve se abrir as chaves após um espaço em branco dos parenteses, além de um espaço em branco entre o nome da função e os parenteses;
-* **2.1.3** Deve se utilizar uma linha em branco para separação de cada método;
-* **2.1.4** Deve se comentar o método uma linha antes de sua declaração.
-* **2.1.5** Deve se utilizar lower camel case para nomes de variáveis e métodos.
-* **2.1.6** Deve se utilizar upper camel case para nomes de classes.
+* **2.1.1** Dois espaços para indentação;
+* **2.1.2** Na indentação de funções, deve-se abrir as chaves após um espaço em branco dos parênteses, além de um espaço em branco entre o nome da função e os parênteses;
+* **2.1.3** Deve-se utilizar uma linha em branco para separação de cada método;
+* **2.1.4** Deve-se comentar o método uma linha antes de sua declaração.
+* **2.1.5** Deve-se utilizar lower camel case para nomes de variáveis e métodos.
+* **2.1.6** Deve-se utilizar upper camel case para nomes de classes.
 * **2.1.7** Utilização do sufixo _const_ para variáveis em que o valor será constante durante todo o ciclo da aplicação.
 
   - Exemplo: [[images/CommentLineExample.png]]
 
 * **2.1.8** Limite de 80 caracteres por linha de código;
-* **2.1.8** Deve se utilizar aspas simples a não ser que esteja escrevendo um texto em JSON. Exemplo: 
+* **2.1.8** Deve-se utilizar aspas simples a não ser que esteja escrevendo um texto em JSON. Exemplo: 
     
     var foo = 'bar'; **Correto**
 
@@ -45,17 +46,17 @@
 
 ## 2.2 Padrões de Typescript
 
-  Foi definido pelos membros do grupo que se utilizaria os padrões para utilização de Typescript sugeridos pelo framework [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html), tendo em vista que é o framework que a equipe utilizará no projeto. Os seguintes padrões devem ser seguidos e respeitados.
+<p align = "justify" >  Foi definido pelos membros do grupo que serão aplicados os padrões para utilização de Typescript sugeridos pelo framework [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html), tendo em vista que é o framework que a equipe utilizará no projeto. Os seguintes padrões devem ser seguidos e respeitados.
 
 ### Regra do Um
 
 * **2.2.1** Definir apenas um componente ou serviço por arquivo, de maneira a facilitar a leitura e entendimento de cada arquivo.
 
-* **2.2.2** Definir funções pequenas, de maneira a facilitar a leitura de cada uma delas. Uma prática recomendada é a transformação funções grandes em várias pequenas funções.
+* **2.2.2** Definir funções pequenas, de maneira a facilitar a leitura de cada uma delas. Uma prática recomendada é a transformação de funções grandes em várias pequenas funções.
 
 ### Convenções para Nomes
 
-* **2.2.3** Utilizar um padrão para nomeamento de arquivos, de maneira a definir primeiramente seu nome e depois seu tipo. Além disso, deve se utilizar nomes significativos para cada arquivo.
+* **2.2.3** Utilizar um padrão para nomear arquivos, de maneira a definir primeiramente seu nome e depois seu tipo. Além disso, deve-se utilizar nomes significativos para cada arquivo.
   - Exemplo: Arquivo do componente login seria login.component.ts
 
 * **2.2.4** Utilização de pontos e traços para a definição de um arquivo, de maneira a utilizar traços para separar palavras no nome e pontos para separar nome e tipo.
@@ -63,7 +64,7 @@
 
 * **2.2.5** Utilização de nomes de componentes padrões do Angular, de maneira a criar tipos de componentes apenas quando extremamente necessário.
 
-* **2.2.6** Utilização de nomes signifativos para as classes instanciadas no arquivo, utilizando upper camel case e o reaproveitamento do nome do arquivo para classe.
+* **2.2.6** Utilização de nomes significativos para as classes instanciadas no arquivo, utilizando upper camel case e o reaproveitamento do nome do arquivo para classe.
   - Exemplo: O arquivo student.component.ts teria a classe StudentComponent.
 
 * **2.2.7** Utilização de lower camel case para criação de pastas.
@@ -74,13 +75,13 @@
 * **2.2.9** Utilização do nome da feature para criação de pipes.
   - Exemplo: O pipe @Pipe({ name: 'elipisses' })(...) seria do arquivo elipisses.pipe.ts.
 
-* **2.2.10** Utilização do mesmo nome de arquivos para o arquivo teste, apenas adicionando o sufixo spec antes após o nome do arquivo.
+* **2.2.10** Utilização do mesmo nome de arquivos para o arquivo teste, apenas adicionando o sufixo spec após o nome do arquivo.
   - Exemplo: O arquivo student.component.ts teria como arquivo de teste student.component.spec.ts.
 
 * **2.2.11** Utilização do sufixo module para arquivos que contenham Ng Module. Além disso, para arquivos de rotas deve-se adicionar o sufixo ''-routing''.
   - Exemplo: Arquivo de rotas seria heroes-routing.module.ts e o padrão seria heroes.module.ts.
 
-### Conveções para Pastas
+### Convenções para Pastas
 
 * **2.2.12** Criação de pastas com nomes significativos para as features, em upper camel case.
   - Exemplo: Para os arquivos referentes ao sistema de login, deve ser criada a pasta Login.
