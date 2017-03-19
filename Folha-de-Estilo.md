@@ -46,7 +46,7 @@
 
 ## 2.2 Padrões de Typescript
 
-<p align = "justify" >  Foi definido pelos membros do grupo que serão aplicados os padrões para utilização de Typescript sugeridos pelo framework [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html), tendo em vista que é o framework que a equipe utilizará no projeto. Os seguintes padrões devem ser seguidos e respeitados.
+ Foi definido pelos membros do grupo que serão aplicados os padrões para utilização de Typescript sugeridos pelo framework [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html), tendo em vista que é o framework que a equipe utilizará no projeto. Os seguintes padrões devem ser seguidos e respeitados.
 
 ### Regra do Um
 
