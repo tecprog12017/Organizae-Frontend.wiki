@@ -5,7 +5,7 @@
 | 1.0 | 18/03/2017 | Matheus Joranhezon | Criando a folha de estilo |
 | 1.1 | 18/03/2017 | Matheus Joranhezon | Criando sumário para navegação da folha |
 | 1.2 | 18/03/2017 | Matheus Joranhezon | Adicionando imagem para exemplo em padrões gerais|
-
+| 1.3 | 19/03/2017 | Fabíola Malta | Adicionando tópicos de padrões gerais|
 ------------------------------------
 
 ## Sumário
@@ -34,6 +34,14 @@
 * **2.1.7** Utilização do sufixo _const_ para variáveis em que o valor será constante durante todo o ciclo da aplicação.
 
   - Exemplo: [[images/CommentLineExample.png]]
+
+* **2.1.8** Limite de 80 caracteres por linha de código;
+* **2.1.8** Deve se utilizar aspas simples a não ser que esteja escrevendo um texto em JSON. Exemplo: 
+    
+    var foo = 'bar'; **Correto**
+
+    var foo = "bar"; **Incorreto**
+
 
 ## 2.2 Padrões de Typescript
 
