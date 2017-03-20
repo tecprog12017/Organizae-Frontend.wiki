@@ -1,3 +1,7 @@
+| Version | Date | Author | Edition motive |
+| ------- | ---- | ------ | -------------- |
+| 1.0 | 20/03/2017 | Matheus Joranhezon | Creating the file |
+
 ## 1 - Introduction
 
   As the team analyzed a lot of characteristics about the project, it was decided to take an agile approach. This decision was based on the experience of the members with agile methods, as well as the goal and time it has to deliver the software. Also, the team will not to follow all the rules of a single framework, but will make an hybrid of Scrum, Kanban and XP, since aspects from both will be beneficial to the project, while others aspects would only cause overhead. 
