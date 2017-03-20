@@ -1,6 +1,7 @@
 | Version | Date | Author | Edition Motive |
 | ------- | ---- | ------ | -------------- |
 | 1.0 | 20/03/2017 | Matheus Joranhezon | Creating the file |
+| 1.1 | 20/03/2017 | Fabíola Malta | Revision |
 
 -------------------------------------------------------------------------
 
