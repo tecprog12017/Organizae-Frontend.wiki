@@ -7,6 +7,7 @@
 | 1.2 | 18/03/2017 | Matheus Joranhezon | Adicionando imagem para exemplo em padrões gerais|
 | 1.3 | 19/03/2017 | Fabíola Malta | Adicionando tópicos de padrões gerais|
 | 1.4 | 19/03/2017 | Renata Souza  | Revisão |
+| 1.5 | 19/03/2017 | Matheus Joranhezon | Revisão |
 ------------------------------------
 
 ## Sumário
@@ -51,8 +52,95 @@
 ### Regra do Um
 
 * **2.2.1** Definir apenas um componente ou serviço por arquivo, de maneira a facilitar a leitura e entendimento de cada arquivo.
+  Exemplo: 
 
-* **2.2.2** Definir funções pequenas, de maneira a facilitar a leitura de cada uma delas. Uma prática recomendada é a transformação de funções grandes em várias pequenas funções.
+**Incorreto**
+
+```
+import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule, Component, OnInit } from '@angular/core';
+class Hero {
+  id: number;
+  name: string;
+}
+@Component({
+  selector: 'my-app',
+  template: `
+      <h1>{{title}}</h1>
+      <pre>{{heroes | json}}</pre>
+    `,
+  styleUrls: ['app/app.component.css']
+})
+class AppComponent implements OnInit {
+  title = 'Tour of Heroes';
+  heroes: Hero[] = [];
+  ngOnInit() {
+    getHeroes().then(heroes => this.heroes = heroes);
+  }
+}
+@NgModule({
+  imports: [ BrowserModule ],
+  declarations: [ AppComponent ],
+  exports: [ AppComponent ],
+  bootstrap: [ AppComponent ]
+})
+export class AppModule { }
+platformBrowserDynamic().bootstrapModule(AppModule);
+const HEROES: Hero[] = [
+  {id: 1, name: 'Bombasto'},
+  {id: 2, name: 'Tornado'},
+  {id: 3, name: 'Magneta'},
+];
+function getHeroes(): Promise<Hero[]> {
+  return Promise.resolve(HEROES); // TODO: get hero data from the server;
+}
+```  
+
+**Correto**
+
+```
+import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule, Component, OnInit } from '@angular/core';
+class Hero {
+  id: number;
+  name: string;
+}
+@Component({
+  selector: 'my-app',
+  template: `
+      <h1>{{title}}</h1>
+      <pre>{{heroes | json}}</pre>
+    `,
+  styleUrls: ['app/app.component.css']
+})
+class AppComponent implements OnInit {
+  title = 'Tour of Heroes';
+  heroes: Hero[] = [];
+  ngOnInit() {
+    getHeroes().then(heroes => this.heroes = heroes);
+  }
+}
+@NgModule({
+  imports: [ BrowserModule ],
+  declarations: [ AppComponent ],
+  exports: [ AppComponent ],
+  bootstrap: [ AppComponent ]
+})
+export class AppModule { }
+platformBrowserDynamic().bootstrapModule(AppModule);
+const HEROES: Hero[] = [
+  {id: 1, name: 'Bombasto'},
+  {id: 2, name: 'Tornado'},
+  {id: 3, name: 'Magneta'},
+];
+function getHeroes(): Promise<Hero[]> {
+  return Promise.resolve(HEROES); // TODO: get hero data from the server;
+}
+```
+
+* **2.2.2** Definir funções com poucas linhas, de maneira a facilitar a leitura de cada uma delas. Uma prática recomendada é a transformação de funções com muitas linhas em várias funções de poucas linhas. O limite de linhas para função é de 80 linhas.
 
 ### Convenções para Nomes
 
