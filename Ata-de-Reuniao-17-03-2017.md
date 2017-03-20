@@ -6,23 +6,17 @@
 
 ## Participantes
 
-Daniel Oda
-
-Gabriela Alves
-
-Lucas Oliveira (Ausente)
-
-Hugo Carvalho
-
-Fabíola Malta
-
-Vitor Menezes
-
-Luis Gustavo 
-
-Matheus Joranhezon
-
-Renata Souza
+|Participantes|
+|-------------|
+|Daniel Oda|
+|Gabriela Alves|
+|Lucas Oliveira (Ausente)|
+|Hugo Carvalho|
+|Fabíola Malta|
+|Vitor Menezes|
+|Luis Gustavo|
+|Matheus Joranhezon|
+|Renata Souza|
 
 ## Pauta
 
