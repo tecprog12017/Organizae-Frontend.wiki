@@ -10,4 +10,4 @@
 
 ## 2. Backend Choice
 
-  The backend language choice also followed the same criteria, the choice then being the Node.js framework. It is also important to notice that node was chosen because of it's integration with angular, which ionic's interface is built upon. Since both frontend and backend are javascript based, integration is between the two of them is simplified. Also, for the same reason, it was decided to use the noSQL MongoDB.
+  The backend language choice also followed the same criteria, the choice then being the Node.js framework. It is also important to notice that node was chosen because of it's integration with angular, which ionic's interface is built upon. Since both frontend and backend are javascript based, integration between the two of them is simplified. Also, for the same reason, it was decided to use the noSQL MongoDB.
