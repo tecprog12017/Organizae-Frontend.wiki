@@ -8,26 +8,27 @@
 | 1.3 | 19/03/2017 | Fabíola Malta | Adicionando tópicos de padrões gerais|
 | 1.4 | 19/03/2017 | Renata Souza  | Revisão |
 | 1.5 | 19/03/2017 | Matheus Joranhezon | Revisão |
+| 1.6 | 21/03/2017 | Fabíola Malta | English Translation |
 ------------------------------------
 
-## Sumário
+## Summary
 
-* 1 [Introdução](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#1-introdu%C3%A7%C3%A3o)
-* 2 [Padrões de Estilo](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#2-padr%C3%B5es-de-estilo)
-  - 2.1 [Padrões Gerais](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#21-padr%C3%B5es-gerais)
-  - 2.2 [Padrões de Typescript](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#22-padr%C3%B5es-de-typescript)
+* 1 [Introduction](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#1-introdu%C3%A7%C3%A3o)
+* 2 [Style Patterns](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#2-padr%C3%B5es-de-estilo)
+  - 2.1 [Default Patterns](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#21-padr%C3%B5es-gerais)
+  - 2.2 [Typescript Patterns](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#22-padr%C3%B5es-de-typescript)
 
-## 1. Introdução
+## 1. Introduction
 
- Este documento tem como objetivo definir uma folha de estilo a ser usada pelos desenvolvedores do software _Organizaê_, de maneira a definir um padrão a ser utilizado no código. Voltado para o frontend da aplicação, este documento irá definir padrões a serem aplicados em arquivos **Typescript**.
+ This document has the goal to define a style sheet that will be used by the team of the software _Organizaê_, to ensure that a pattern is followed while the team produces the code. This style sheet is focused on the frontend patterns that will be followed, as well as **Typescript** and **Javascript** default patterns.
 
-## 2. Padrões de Estilo
+## 2. Style Patterns
 
-## 2.1 Padrões Gerais
+## 2.1 General Patterns
 
- Foi definido por meio de discussão do grupo na [reunião](https://github.com/tecprog12017/Organizae-Frontend/wiki/Ata-de-Reuniao-17-03-2017) do dia 17 de março de 2017 que os seguintes padrões seriam utilizados, sendo eles em typescript ou em javascript:
+  It was defined during our [meeting](https://github.com/tecprog12017/Organizae-Frontend/wiki/Ata-de-Reuniao-17-03-2017) which happened on 17th march that the following patterns would be followed in the project, being  our code typescript or javascript:
 
-* **2.1.1** Dois espaços para indentação;
+* **2.1.1** Two indents spaces;
 * **2.1.2** Na indentação de funções, deve-se abrir as chaves após um espaço em branco dos parênteses, além de um espaço em branco entre o nome da função e os parênteses;
 * **2.1.3** Deve-se utilizar uma linha em branco para separação de cada método;
 * **2.1.4** Deve-se comentar o método uma linha antes de sua declaração.
