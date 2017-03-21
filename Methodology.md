@@ -1,10 +1,11 @@
 | Version | Date | Author | Edition motive |
 | ------- | ---- | ------ | -------------- |
-| 1.0 | 20/03/2017 | Matheus Joranhezon | Creating the file |
+| 1.0 | 20/03/2017 | Matheus Joranhezon | Creating page |
+| 1.1 | 21/03/2017 | Vitor Menezes | Revision |
 
 ## 1 - Introduction
 
-  As the team analyzed a lot of characteristics about the project, it was decided to take an agile approach. This decision was based on the experience of the members with agile methods, as well as the goal and time it has to deliver the software. Also, the team will not to follow all the rules of a single framework, but will make an hybrid of Scrum, Kanban and XP, since aspects from both will be beneficial to the project, while others aspects would only cause overhead. 
+  As the team analyzed a lot of characteristics about the project, it was decided to take an agile approach. This decision was based on the experience of the members with agile methods, as well as the goal and time we have to deliver the software. Also, the team will not to follow all the rules of a single framework, but will make an hybrid of Scrum, Kanban and XP, since aspects from both will be beneficial to the project, while others aspects would only cause overhead. 
 
 ## 2 - Team process
 
@@ -12,15 +13,15 @@
 
 ### 2.1.1. Sprint
 
-  Our team sprints are one week long initially, we may change it according to our needs.
+  Our team's sprints are one week long initially, we may change it according to our needs.
 
 ### 2.1.2. Daily meeting
 
-  Daily meeting are made on slack five days a week. It was decided to use slack for the lack of available meeting time between the members.
+  Daily meetings are made on Slack five days a week. It was decided to use Slack for the lack of available meeting time among the members.
 
 ### 2.1.3. Product backlog
 
-   For organizing our user histories we are using a product backlog.
+   We are using a product backlog to organize our user stories.
 
 ### 2.1.4. Sprint Retrospective
 
@@ -38,11 +39,11 @@
 
 ### 2.2.3. Values
 
-  We see XP values as something important. They are: Communication, courage, feedback, respect and simplicity.
+  We see XP values as something important. They are: communication, courage, feedback, respect and simplicity.
 
 ### 2.2.4. Testing 
 
-  Our user histories will only be considered as delivered once they are implemented and tested. It’s important to have unit test implemented.
+  Our user histories will only be considered as delivered once they are implemented and tested. It’s important to have unit tests implemented.
 
 ### 2.2.5. Continuous Integration and Continuous Deploy
 
