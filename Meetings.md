@@ -1,1 +1,1 @@
-* [Minutes 17/03/2017](https://github.com/tecprog12017/Organizae-Frontend/wiki/Minutes-17-03-2017)
+* [Minute 17/03/2017](https://github.com/tecprog12017/Organizae-Frontend/wiki/Minute-17-03-2017)
