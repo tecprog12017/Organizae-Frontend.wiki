@@ -1,4 +1,4 @@
-| Version | Date | Author | Edition Motive |
+| Version | Date | Author | Reason of Edition |
 | ------- | ---- | ------ | -------------- |
 | 1.0 | 20/03/2017 | Matheus Joranhezon | Creating page |
 | 1.1 | 20/03/2017 | Fabíola Malta | Revision |
