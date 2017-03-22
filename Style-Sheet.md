@@ -10,6 +10,7 @@
 | 1.5 | 19/03/2017 | Matheus Joranhezon | Review |
 | 1.6 | 21/03/2017 | Fabíola Malta | English Translation |
 | 1.7 | 22/03/2017 | Luis Gustavo | Review and English Translation |
+| 1.8 | 22/03/2017 | Luis Gustavo | Finishing translating |
 ------------------------------------
 
 ## Summary
@@ -162,7 +163,7 @@ function getHeroes(): Promise<Hero[]> {
 * **2.2.8** Reusing the name of the files to create for the creating of this selector, so as not to confuse with HTML.
   - Example: The file student-login.component.ts would have the selector 'student-login'
 
-* **2.2.9** Useing the name of the feature to create pipes.
+* **2.2.9** Using the name of the feature to create pipes.
   - Example: The pipe @Pipe({ name: 'elipisses' })(...) would be of the file elipisses.pipe.ts.
 
 * **2.2.10** Using the same name of the files for the test file, only adding the suffix spec after the name of the file.
@@ -171,22 +172,22 @@ function getHeroes(): Promise<Hero[]> {
 * **2.2.11** Using the suffix module to files that has Ng Module. Besides that, to route files should be added the suffix ''-routing''.
   - Example: Route File would be heroes-routing.module.ts and the standard would be heroes.module.ts.
 
-### Convenções para Pastas
+### Folder convention
 
-* **2.2.12** Criação de pastas com nomes significativos para as features, em upper camel case.
-  - Exemplo: Para os arquivos referentes ao sistema de login, deve ser criada a pasta Login.
+* **2.2.12** Creting folders with meaningful names for the features, in upper camel case.
+  - Example: To the files referring to login system, should be created the Login folder.
 
-* **2.2.13** Organização de arquivos nas pastas que são referentes a tal funcionalidade.
-  - Exemplo: Os arquivos referentes a login devem pertencer a pasta Login.
+* **2.2.13** Organizing files in folders that refer to such functionality.
+  - Example: The files referring to loginmust belong to Login folder.
 
-* **2.2.14** Todo componente deve ter sua própria pasta, de maneira a organizar e melhorar o entendimento do relacionamento entre arquivos.
+* **2.2.14** Every component must have it's own folder, in order to organize and improve understanding of the relationship between files.
 
-### Convenções para Componentes
+### Component convention
 
-* **2.2.14** Todo componente deve possuir um selector, de maneira a facilitar a chamada de tal template em outro componente.
+* **2.2.14** Every component must have a selector selector, in order to facilitate the call of such template in another component.
 
-* **2.2.15** Todo componente deve possuir um arquivo html com o mesmo nome que ele, de maneira a localizar o estilo que tal componente deve seguir.
-  - Exemplo: O componente hero.component.ts deve possuir um correspondente chamado hero.component.html
+* **2.2.15** Every component must have an html file with the same name as it, in order to locate the style that such component should follow.
+  - Example: The component hero.component.ts must have a corresponding component called hero.component.html
 
-* **2.2.16** Todo componente deve possuir um arquivo css com o mesmo nome que ele, de maneira a localizar os detalhes e padrões que tal componente deve seguir.
-  - Exemplo: O componente hero.component.ts deve possuir um correspondente chamado hero.component.css
+* **2.2.16** Every component must have an css file with the same name as it, in order to locate the details and patterns that such component should follow.
+  - Example: The component hero.component.ts must have a corresponding component called hero.component.css
