@@ -9,6 +9,7 @@
 | 1.4 | 19/03/2017 | Renata Souza  | Review |
 | 1.5 | 19/03/2017 | Matheus Joranhezon | Review |
 | 1.6 | 21/03/2017 | Fabíola Malta | English Translation |
+| 1.7 | 22/03/2017 | Luis Gustavo | Review and English Translation |
 ------------------------------------
 
 ## Summary
@@ -53,9 +54,9 @@
 ### Rule of One
 
 * **2.2.1** Define one thing, such as a service or component, per file, making it easier to read and understand each file.
-  Exemple: 
+  Example: 
 
-**Incorreto**
+**Incorrect**
 
 ```
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
@@ -98,7 +99,7 @@ function getHeroes(): Promise<Hero[]> {
 }
 ```  
 
-**Correto**
+**Correct**
 
 ```
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
@@ -146,29 +147,29 @@ function getHeroes(): Promise<Hero[]> {
 ### Name Convention
 
 * **2.2.3** Using a pattern to name files, in a way that it must be defined first its name and after its type. Besides that, it must be used meaningful names for each file.
-  - Exemple: File for login components would be login.component.ts
+  - Example: File for login components would be login.component.ts
 
 * **2.2.4** Define file name using dots and traces, in a way that traces separate words in name and dots separate name and type.
-  - Exemple: register-account.service.ts
+  - Example: register-account.service.ts
 
 * **2.2.5** Components must be named in Angulars patterns, creating all kinds of components only when extremely required.
 
-* **2.2.6** Utilização de nomes significativos para as classes instanciadas no arquivo, utilizando upper camel case e o reaproveitamento do nome do arquivo para classe.
-  - Exemplo: O arquivo student.component.ts teria a classe StudentComponent.
+* **2.2.6** Using meaningful names for the instanced classes in the file, using upper camel case and reusing the name of the file for the class.
+  - Example: The file student.component.ts would have the class StudentComponent.
 
-* **2.2.7** Utilização de lower camel case para criação de pastas.
+* **2.2.7** Using lower camel case to create folders.
 
-* **2.2.8** Reaproveitamento do nome de arquivos para criação do selector deste de maneira a não confundir com HTML.
-  - Exemplo: O arquivo student-login.component.ts teria o selector 'student-login'
+* **2.2.8** Reusing the name of the files to create for the creating of this selector, so as not to confuse with HTML.
+  - Example: The file student-login.component.ts would have the selector 'student-login'
 
-* **2.2.9** Utilização do nome da feature para criação de pipes.
-  - Exemplo: O pipe @Pipe({ name: 'elipisses' })(...) seria do arquivo elipisses.pipe.ts.
+* **2.2.9** Useing the name of the feature to create pipes.
+  - Example: The pipe @Pipe({ name: 'elipisses' })(...) would be of the file elipisses.pipe.ts.
 
-* **2.2.10** Utilização do mesmo nome de arquivos para o arquivo teste, apenas adicionando o sufixo spec após o nome do arquivo.
-  - Exemplo: O arquivo student.component.ts teria como arquivo de teste student.component.spec.ts.
+* **2.2.10** Using the same name of the files for the test file, only adding the suffix spec after the name of the file.
+  - Example: The file student.component.ts would have the test file student.component.spec.ts.
 
-* **2.2.11** Utilização do sufixo module para arquivos que contenham Ng Module. Além disso, para arquivos de rotas deve-se adicionar o sufixo ''-routing''.
-  - Exemplo: Arquivo de rotas seria heroes-routing.module.ts e o padrão seria heroes.module.ts.
+* **2.2.11** Using the suffix module to files that has Ng Module. Besides that, to route files should be added the suffix ''-routing''.
+  - Example: Route File would be heroes-routing.module.ts and the standard would be heroes.module.ts.
 
 ### Convenções para Pastas
 
