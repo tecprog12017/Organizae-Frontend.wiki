@@ -1,13 +1,13 @@
 ------------------------------------
 
-| Versão | Data | Editor | Motivo da Edição |
+| Version | Date | Editor | Edit Reason |
 | ------ | ---- | ------ | ---------------- |
-| 1.0 | 18/03/2017 | Matheus Joranhezon | Criando a folha de estilo |
-| 1.1 | 18/03/2017 | Matheus Joranhezon | Criando sumário para navegação da folha |
-| 1.2 | 18/03/2017 | Matheus Joranhezon | Adicionando imagem para exemplo em padrões gerais|
-| 1.3 | 19/03/2017 | Fabíola Malta | Adicionando tópicos de padrões gerais|
-| 1.4 | 19/03/2017 | Renata Souza  | Revisão |
-| 1.5 | 19/03/2017 | Matheus Joranhezon | Revisão |
+| 1.0 | 18/03/2017 | Matheus Joranhezon | Creating style sheet |
+| 1.1 | 18/03/2017 | Matheus Joranhezon | Creating summary |
+| 1.2 | 18/03/2017 | Matheus Joranhezon | Adding image example|
+| 1.3 | 19/03/2017 | Fabíola Malta | Adding General Patterns topics|
+| 1.4 | 19/03/2017 | Renata Souza  | Review |
+| 1.5 | 19/03/2017 | Matheus Joranhezon | Review |
 | 1.6 | 21/03/2017 | Fabíola Malta | English Translation |
 ------------------------------------
 
@@ -29,31 +29,31 @@
   It was defined during our [meeting](https://github.com/tecprog12017/Organizae-Frontend/wiki/Ata-de-Reuniao-17-03-2017) which happened on 17th march that the following patterns would be followed in the project, being  our code typescript or javascript:
 
 * **2.1.1** Two indents spaces;
-* **2.1.2** Na indentação de funções, deve-se abrir as chaves após um espaço em branco dos parênteses, além de um espaço em branco entre o nome da função e os parênteses;
-* **2.1.3** Deve-se utilizar uma linha em branco para separação de cada método;
-* **2.1.4** Deve-se comentar o método uma linha antes de sua declaração.
-* **2.1.5** Deve-se utilizar lower camel case para nomes de variáveis e métodos.
-* **2.1.6** Deve-se utilizar upper camel case para nomes de classes.
-* **2.1.7** Utilização do sufixo _const_ para variáveis em que o valor será constante durante todo o ciclo da aplicação.
+* **2.1.2** On function indentation, bracket must be open after one white space from parenthesis and there must be a white space between function name and parethesis;
+* **2.1.3** There must be a white line separating methods;
+* **2.1.4** There must be a comment a line before a method declaration.
+* **2.1.5** It should be used lower camel case for variables and methods names.
+* **2.1.6** It should be used upper camel case for classes names.
+* **2.1.7** Constants must be represented with sufix  _const_.
 
-  - Exemplo: [[images/CommentLineExample.png]]
+  - Example: [[images/CommentLineExample.png]]
 
-* **2.1.8** Limite de 80 caracteres por linha de código;
-* **2.1.8** Deve-se utilizar aspas simples a não ser que esteja escrevendo um texto em JSON. Exemplo: 
+* **2.1.8** There is a limit of 80 characters per code line;
+* **2.1.8** It should be used single quotes unless its a JSON being written. For example:
     
-    var foo = 'bar'; **Correto**
+    var foo = 'bar'; **Correct**
 
-    var foo = "bar"; **Incorreto**
+    var foo = "bar"; **Incorrect**
 
 
-## 2.2 Padrões de Typescript
+## 2.2 Typescript Patterns
 
- Foi definido pelos membros do grupo que serão aplicados os padrões para utilização de Typescript sugeridos pelo framework [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html), tendo em vista que é o framework que a equipe utilizará no projeto. Os seguintes padrões devem ser seguidos e respeitados.
+ It was defined by team members that it will be applied Typescript patterns sugested by [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html) framework, since it's our project framework. The following patterns should be used and respected.
 
-### Regra do Um
+### Rule of One
 
-* **2.2.1** Definir apenas um componente ou serviço por arquivo, de maneira a facilitar a leitura e entendimento de cada arquivo.
-  Exemplo: 
+* **2.2.1** Define one thing, such as a service or component, per file, making it easier to read and understand each file.
+  Exemple: 
 
 **Incorreto**
 
@@ -141,17 +141,17 @@ function getHeroes(): Promise<Hero[]> {
 }
 ```
 
-* **2.2.2** Definir funções com poucas linhas, de maneira a facilitar a leitura de cada uma delas. Uma prática recomendada é a transformação de funções com muitas linhas em várias funções de poucas linhas. O limite de linhas para função é de 80 linhas.
+* **2.2.2** Define small functions, making it easier to read each one of them. A recommended practice is transforming functions with lots of lines in multiples functions with fewer lines. The line limit for a function is 80.
 
-### Convenções para Nomes
+### Name Convention
 
-* **2.2.3** Utilizar um padrão para nomear arquivos, de maneira a definir primeiramente seu nome e depois seu tipo. Além disso, deve-se utilizar nomes significativos para cada arquivo.
-  - Exemplo: Arquivo do componente login seria login.component.ts
+* **2.2.3** Using a pattern to name files, in a way that it must be defined first its name and after its type. Besides that, it must be used meaningful names for each file.
+  - Exemple: File for login components would be login.component.ts
 
-* **2.2.4** Utilização de pontos e traços para a definição de um arquivo, de maneira a utilizar traços para separar palavras no nome e pontos para separar nome e tipo.
-  - Exemplo: register-account.service.ts
+* **2.2.4** Define file name using dots and traces, in a way that traces separate words in name and dots separate name and type.
+  - Exemple: register-account.service.ts
 
-* **2.2.5** Utilização de nomes de componentes padrões do Angular, de maneira a criar tipos de componentes apenas quando extremamente necessário.
+* **2.2.5** Components must be named in Angulars patterns, creating all kinds of components only when extremely required.
 
 * **2.2.6** Utilização de nomes significativos para as classes instanciadas no arquivo, utilizando upper camel case e o reaproveitamento do nome do arquivo para classe.
   - Exemplo: O arquivo student.component.ts teria a classe StudentComponent.
