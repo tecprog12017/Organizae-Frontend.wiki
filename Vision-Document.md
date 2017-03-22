@@ -4,6 +4,7 @@
 | ------ | ---- | ------ | ---------------- |
 | 1.0 | 22/03/2017 | Renata Francelino | Creating the Vision Document |
 | 1.1 | 22/03/2017 | Lucas Oliveira | Adding foreword, problem description and product position topics |
+| 1.2 | 22/03/2017 | Gabriela Alves | Adding Product Outlook and Summary of stakeholders |
 ------------------------------------
 
 ## Summary
@@ -39,6 +40,11 @@ To small business that needs self management. Organizaê is a management softwar
 ## Summary of stakeholders
 [Click here to return to the summary](#Summary)
 
+|**Nome** | **Descrição** | **Responsabilidades** |
+| :-----: | :-----------: | :-------------------: | 
+| Development team |Software Engineering students by the UnB and Programming Techniques discipline.|Development of the proposed project using appropriate programming techniques. |
+| Professor | Professor who minister the discipline of programming techniques, Mauricio Serrano. |Track project development and provide appropriate support. |
+
 ## Summary of users
 [Click here to return to the summary](#Summary)
 
@@ -50,6 +56,9 @@ To small business that needs self management. Organizaê is a management softwar
 
 ## Product Outlook
 [Click here to return to the summary](#Summary)
+
+Managing a company involves monitor activities, products or services, and people. Regardless of its size, a good organization is crucial for the company to keep a long life.
+The Organizaê project proposes a software solution to manage the company well, including the  processes development. With a practical tool and with many resources the company manager can have the most relevant data about your organization always in your hands.
 
 ## Assumptions and Dependencies
 [Click here to return to the summary](#Summary)
