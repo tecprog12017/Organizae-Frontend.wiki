@@ -54,7 +54,7 @@ $ ionic start Test1 --v2
   
 Access the directive you created and run the ionic server:
 ```
-$ cd cutePuppyPics
+$ cd Test1
 $ ionic serve
 ```
   
