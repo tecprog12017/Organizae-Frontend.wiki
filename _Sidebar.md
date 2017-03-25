@@ -1,10 +1,13 @@
-# Documentos Gerais
+# Documents
 
-* [Reuniões](https://github.com/tecprog12017/Organizae-Frontend/wiki/Reuni%C3%B5es)
-* [Configuração de Ambiente](https://github.com/tecprog12017/Organizae-Frontend/wiki/Configura%C3%A7%C3%A3o-de-Ambiente)
+* [Meetings](https://github.com/tecprog12017/Organizae-Frontend/wiki/Meetings)
+* [Environment Setting](https://github.com/tecprog12017/Organizae-Frontend/wiki/Enviroment-Setting)
+* [Methodology](https://github.com/tecprog12017/Organizae-Frontend/wiki/Methodology)
+* [Technology](https://github.com/tecprog12017/Organizae-Frontend/wiki/Technology)
+* [Vision document](https://github.com/tecprog12017/Organizae-Frontend/wiki/Vision-Document)
 
-# Padrões de Desenvolvimento
+# Development Patterns
 
-* [Folha de Estilo](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo)
-* [Política do Git](https://github.com/tecprog12017/Organizae-Frontend/wiki/Pol%C3%ADtica-do-Git)
+* [Style sheet](https://github.com/tecprog12017/Organizae-Frontend/wiki/Style-Sheet)
+* [Git Policy](https://github.com/tecprog12017/Organizae-Frontend/wiki/Git-Policy)
 
