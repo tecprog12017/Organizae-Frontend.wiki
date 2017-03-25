@@ -174,7 +174,7 @@ function getHeroes(): Promise<Hero[]> {
 
 ### Folder convention
 
-* **2.2.12** Creting folders with meaningful names for the features, in upper camel case.
+* **2.2.12** Creting folders with meaningful names for the features, in lower camel case.
   - Example: To the files referring to login system, should be created the Login folder.
 
 * **2.2.13** Organizing files in folders that refer to such functionality.
