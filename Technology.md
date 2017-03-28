@@ -4,6 +4,7 @@
 | 1.1 | 20/03/2017 | Fabíola Malta | Revision |
 | 1.2 | 21/03/2017 | Vitor Menezes | Revision |
 | 1.3 | 27/03/2017 | Renata Francelino | Adding descriptions tools |
+| 1.4 | 28/03/2017 | Luis Gustavo | Adding descriptions tools |
 -------------------------------------------------------------------------
 
 ## 1. Introduction
@@ -50,6 +51,11 @@ Node.js is a platform for developing network-based server-side applications usin
 
 Node.js uses a non-blocking event-driven I / O model that makes it lightweight and efficient, ideal for real-time applications with intense data exchange across distributed devices.
 
+## 3.6 Code Climate
+![Code Climate](https://www.filepicker.io/api/file/wyLtFFjXQSOkiymxmsDz)
+
+Code Climate consolidates the results from a suite of static analysis tools, giving a single and real time review for test coverage, complexity, duplication, security, style, and more.
+
 ## Reference pages
 
 * http://ionicframework.com/docs/guide/preface.html;
@@ -59,3 +65,4 @@ Node.js uses a non-blocking event-driven I / O model that makes it lightweight a
 * https://tableless.com.br/o-que-nodejs-primeiros-passos-com-node-js/
 * http://nodebr.com/o-que-e-node-js/
 * https://imasters.com.br/artigo/18334/mongodb/3-razoes-para-usar-mongodb/?trace=1519021197&source=single
+* https://codeclimate.com
