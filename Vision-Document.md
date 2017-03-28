@@ -63,9 +63,6 @@ The Organizaê project proposes a software solution to manage the company well, 
 ## Assumptions and Dependencies
 [Click here to return to the summary](#Summary)
 
-## Main requirements
-[Click here to return to the summary](#Summary)
-
 ## Product Features
 [Click here to return to the summary](#Summary)
 
