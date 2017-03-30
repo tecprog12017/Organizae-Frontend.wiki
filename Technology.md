@@ -5,6 +5,7 @@
 | 1.2 | 21/03/2017 | Vitor Menezes | Revision |
 | 1.3 | 27/03/2017 | Renata Francelino | Adding descriptions tools |
 | 1.4 | 28/03/2017 | Luis Gustavo | Adding descriptions tools |
+| 1.5 | 28/03/2017 | Fabíola Malta | Adding testing and static tools |
 -------------------------------------------------------------------------
 
 ## 1. Introduction
@@ -56,6 +57,29 @@ Node.js uses a non-blocking event-driven I / O model that makes it lightweight a
 
 Code Climate consolidates the results from a suite of static analysis tools, giving a single and real time review for test coverage, complexity, duplication, security, style, and more.
 
+
+## 3.7 Eslint
+
+![Eslint](https://www.smashingmagazine.com/wp-content/uploads/2015/09/eslint-opt1.png)
+
+Eslint is used to keep track of our style sheet on backend.
+
+## 3.8 Mocha
+
+Mocha is a test framework used for nodejs. 
+
+![Mocha](https://cldup.com/xFVFxOioAU.svg)
+
+Command used to run tests:
+
+```
+$ npm test
+```
+Command used to run coverage to tests:
+```
+$ npm run cover
+```
+
 ## Reference pages
 
 * http://ionicframework.com/docs/guide/preface.html;
@@ -66,3 +90,6 @@ Code Climate consolidates the results from a suite of static analysis tools, giv
 * http://nodebr.com/o-que-e-node-js/
 * https://imasters.com.br/artigo/18334/mongodb/3-razoes-para-usar-mongodb/?trace=1519021197&source=single
 * https://codeclimate.com
+* http://dsernst.com/2015/09/02/node-mocha-travis-istanbul-coveralls-unit-tests-coverage-for-your-open-source-project/
+* https://mochajs.org/
+* http://eslint.org/
