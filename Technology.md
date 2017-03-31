@@ -66,19 +66,17 @@ Eslint is used to keep track of our style sheet on backend.
 
 ## 3.8 Mocha
 
-Mocha is a test framework used for nodejs. 
 
 ![Mocha](https://cldup.com/xFVFxOioAU.svg)
 
-Command used to run tests:
 
-```
-$ npm test
-```
-Command used to run coverage to tests:
-```
-$ npm run cover
-```
+Mocha is a test framework used for nodejs. 
+
+## 3.9 Jasmine
+
+![Jasmine](https://jasmine.github.io/images/jasmine-horizontal-small.png)
+
+Jasmine is a test framework used for Angular 2.
 
 ## Reference pages
 
@@ -93,3 +91,4 @@ $ npm run cover
 * http://dsernst.com/2015/09/02/node-mocha-travis-istanbul-coveralls-unit-tests-coverage-for-your-open-source-project/
 * https://mochajs.org/
 * http://eslint.org/
+* https://jasmine.github.io/
