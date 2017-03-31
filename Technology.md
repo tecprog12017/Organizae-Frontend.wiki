@@ -92,3 +92,4 @@ Jasmine is a test framework used for Angular 2.
 * https://mochajs.org/
 * http://eslint.org/
 * https://jasmine.github.io/
+* https://www.joshmorony.com/introduction-to-testing-ionic-2-applications-with-testbed/
