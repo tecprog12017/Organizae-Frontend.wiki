@@ -5,6 +5,7 @@
 * [Methodology](https://github.com/tecprog12017/Organizae-Frontend/wiki/Methodology)
 * [Technology](https://github.com/tecprog12017/Organizae-Frontend/wiki/Technology)
 * [Vision document](https://github.com/tecprog12017/Organizae-Frontend/wiki/Vision-Document)
+* [Useful Commands](https://github.com/tecprog12017/Organizae-Frontend/wiki/Useful-Commands)
 
 # Development Patterns
 
