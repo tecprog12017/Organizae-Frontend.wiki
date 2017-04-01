@@ -25,6 +25,7 @@ These sprint focus was to start developing and configuring continuous integratio
 |-----------------|-----|---------|
 | Team difficulty with new technologies | New technologies | Spend more time studying to get used to the new technology |
 | Lack of commitment of some team members | Unknown | Start taking the project more seriously |
+| Lack of communication | Lack of intimacy among team members | Start doing dailies |
 
 
 
