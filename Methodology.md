@@ -5,7 +5,7 @@
 
 ## 1 - Introduction
 
-  As the team analyzed a lot of characteristics about the project, it was decided to take an agile approach. This decision was based on the experience of the members with agile methods, as well as the goal and time we have to deliver the software. Also, the team will not to follow all the rules of a single framework, but will make an hybrid of Scrum, Kanban and XP, since aspects from both will be beneficial to the project, while others aspects would only cause overhead. 
+  As the team analyzed a lot of characteristics about the project, it was decided to take an agile approach. This decision was based on the experience of the members with agile methods, as well as the goal and it has to deliver the software. Also, the team will not to follow all the rules of a single framework, but will make an hybrid of Scrum, Kanban and XP, since aspects from both will be beneficial to the project, while others aspects would only cause overhead. 
 
 ## 2 - Team process
 
