@@ -13,17 +13,19 @@ These sprint focus was to start developing and configuring continuous integratio
 ## 1.2. Knowledge Board
 
 
-![Knowledge Board](https://raw.githubusercontent.com/wiki/tecprog12017/Organizae-Frontend/images/KnowledgeBoard0.png) 
+![Knowledge Board](images/KnowledgeBoard1.png) 
 
 ## 1.3. Restrospective
 | Positive Aspects |
 |------------------|
-| Learning how to use new technologies | 
-| Improved our integration e code analysis | 
+| Improved technology knowledge of some team members | 
+| Improved our integration and code analysis | 
 
 |Negative aspects |Motive| How to improve|
 |-----------------|-----|---------|
-|Team difficulty with new technologies |New technologies |More time to get used to new things|
+| Team difficulty with new technologies | New technologies | Spend more time studying to get used to the new technology |
+| Lack of commitment of some team members | Unknown | Start taking the project more seriously |
+
 
 
 # 2. Results:
