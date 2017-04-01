@@ -3,7 +3,7 @@ These sprint focus was to have a better view of the project, writing requirement
 
 ## 1.1. Backlog
 
-| TS (Technical Story) | História | Pontuação |
+| TS (Technical Story) | Story | Pontuation |
 |----------------------|----------|-----------|
 | #1 | As a developer, I want to configure the database so that our project can flow. | 1  |
 | #2 | As a developer, I want to configure our SDK so that we can an emulation.  | 4  |
