@@ -7,6 +7,7 @@
 | 1.2 | 22/03/2017 | Gabriela Alves | Adding Product Outlook and Summary of stakeholders |
 | 1.3 | 01/04/2017 | Matheus Joranhezon | Grammatical revision |
 | 1.4 | 01/04/2017 | Matheus Joranhezon | Adding user summary and user environment |
+| 1.5 | 01/04/2017 | Matheus Joranhezon | Adding product features and assumptions |
 ------------------------------------
 
 ## Summary
@@ -60,15 +61,24 @@
 
 ## Alternatives and Competition
 
+
 ## Product Outlook
 
   Managing a company involves monitoring activities, products, services, and people. Regardless of its size, a good organization is crucial for the company to keep on the market. The Organizaê project proposes a software solution to manage the company efficiently, including the processes development. With a practical tool and with many resources the company manager can have the most relevant data about your organization always in his hands.
 
 ## Assumptions and Dependencies
 
+* A smartphone with ios or android operating system;
+* Internet connection for the smartphone;
+
 
 ## Product Features
 
-
-## Bibliographic references
+* Process manipulation;
+* Inventory management;
+* Employee activities management;
+* Budget control;
+* Calculation of product selling prices;
+* Management of employee payments;
+* Real time manipulation of a kanban board;
 
