@@ -5,7 +5,7 @@
 | 1.0 | 22/03/2017 | Renata Francelino | Creating the Vision Document |
 | 1.1 | 22/03/2017 | Lucas Oliveira | Adding foreword, problem description and product position topics |
 | 1.2 | 22/03/2017 | Gabriela Alves | Adding Product Outlook and Summary of stakeholders |
-| 1.3 | 01/04/2017 | Matheus Joranhezon | Adding Product Outlook and Summary of stakeholders |
+| 1.3 | 01/04/2017 | Matheus Joranhezon | Grammatical revision |
 ------------------------------------
 
 ## Summary
