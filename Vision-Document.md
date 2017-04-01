@@ -25,7 +25,7 @@
 
 ## 1. Foreword
 
-    This document, concerning  the Organizaê project, has as it's target define scope, problem description, stakeholders, users, requirements, product features, product outlook and user environment. The project target is to create an app that helps small business to have a better organization, going all the way through inventory control to kanban boards.  
+  This document, concerning  the Organizaê project, has as it's target define scope, problem description, stakeholders, users, requirements, product features, product outlook and user environment. The project target is to create an app that helps small business to have a better organization, going all the way through inventory control to kanban boards.  
 
 ## 2. Problem Description
 
@@ -37,7 +37,7 @@
 
 ## 3. Product position statement
 
-    The app is being developed for small business that needs self management. With that in mind, the software is being created with features that helps the enterprise apply process control, as well as constant interaction between employees. The idea is to make an app so simple to use that even people without management skills will be able to manage their enterprises.
+  The app is being developed for small business that needs self management. With that in mind, the software is being created with features that helps the enterprise apply process control, as well as constant interaction between employees. The idea is to make an app so simple to use that even people without management skills will be able to manage their enterprises.
 
 
 ## Summary of stakeholders
@@ -56,14 +56,13 @@
 
 ## User environment
 
-    The software must provide a real time interaction between multiple users at all times. Taking that in consideration as well as the fact that smartphones are owned by almost everyone today, the team decided that the platform will be an hybrid app, to make sure that almost everyone will be able to use it. But, with the real time functionality comes the need of an internet connection, which provide an issue for the user.
+  The software must provide a real time interaction between multiple users at all times. Taking that in consideration as well as the fact that smartphones are owned by almost everyone today, the team decided that the platform will be an hybrid app, to make sure that almost everyone will be able to use it. But, with the real time functionality comes the need of an internet connection, which provide an issue for the user.
 
 ## Alternatives and Competition
 
 ## Product Outlook
 
-Managing a company involves monitoring activities, products, services, and people. Regardless of its size, a good organization is crucial for the company to keep a long life.
-The Organizaê project proposes a software solution to manage the company efficiently, including the processes development. With a practical tool and with many resources the company manager can have the most relevant data about your organization always in his hands.
+  Managing a company involves monitoring activities, products, services, and people. Regardless of its size, a good organization is crucial for the company to keep on the market. The Organizaê project proposes a software solution to manage the company efficiently, including the processes development. With a practical tool and with many resources the company manager can have the most relevant data about your organization always in his hands.
 
 ## Assumptions and Dependencies
 
