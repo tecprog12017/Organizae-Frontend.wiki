@@ -6,6 +6,7 @@
 | 1.1 | 22/03/2017 | Lucas Oliveira | Adding foreword, problem description and product position topics |
 | 1.2 | 22/03/2017 | Gabriela Alves | Adding Product Outlook and Summary of stakeholders |
 | 1.3 | 01/04/2017 | Matheus Joranhezon | Grammatical revision |
+| 1.4 | 01/04/2017 | Matheus Joranhezon | Adding user summary and user environment |
 ------------------------------------
 
 ## Summary
@@ -24,7 +25,7 @@
 
 ## 1. Foreword
 
-This document, concerning  the Organizaê project, has as it's target define scope, problem description, stakeholders, users, requirements, product features, product outlook and user environment. The project target is to create an app that helps small business to have a better organization, going all the way through inventory control to kanban boards.  
+    This document, concerning  the Organizaê project, has as it's target define scope, problem description, stakeholders, users, requirements, product features, product outlook and user environment. The project target is to create an app that helps small business to have a better organization, going all the way through inventory control to kanban boards.  
 
 ## 2. Problem Description
 
@@ -36,27 +37,28 @@ This document, concerning  the Organizaê project, has as it's target define sco
 
 ## 3. Product position statement
 
-The app is being developed for small business that needs self management. With that in mind, the software is being created with features that helps the enterprise apply process control, as well as constant interaction between employees. The idea is to make an app so simple to use that even people without management skills will be able to manage their enterprises.
+    The app is being developed for small business that needs self management. With that in mind, the software is being created with features that helps the enterprise apply process control, as well as constant interaction between employees. The idea is to make an app so simple to use that even people without management skills will be able to manage their enterprises.
 
-## Product position statement
-[Click here to return to the summary](#Summary)
 
 ## Summary of stakeholders
-[Click here to return to the summary](#Summary)
 
 |**Name** | **Description** | **Responsabilities** |
-| :-----: | :-----------: | :-------------------: | 
+| :-----: | :-------------: | :------------------: | 
 | Development team |Software Engineering students at the University of Brasilia that are taking Programming Techniques discipline.|Development of the proposed project using appropriate programming techniques. |
 | Professor | Professor who minister the discipline of programming techniques, Mauricio Serrano. |Track project development and provide appropriate support. |
 
 ## Summary of users
-[Click here to return to the summary](#Summary)
+
+|**Name** | **Description** |
+| :-----: | :-------------: |
+| Manager | Team of selected users who will be able to create teams, boards, meetings, etc. | 
+| Employee | Team of members selected by the managers who will be able to do only their designed tasks |
 
 ## User environment
-[Click here to return to the summary](#Summary)
+
+    The software must provide a real time interaction between multiple users at all times. Taking that in consideration as well as the fact that smartphones are owned by almost everyone today, the team decided that the platform will be an hybrid app, to make sure that almost everyone will be able to use it. But, with the real time functionality comes the need of an internet connection, which provide an issue for the user.
 
 ## Alternatives and Competition
-[Click here to return to the summary](#Summary)
 
 ## Product Outlook
 
@@ -65,12 +67,9 @@ The Organizaê project proposes a software solution to manage the company effici
 
 ## Assumptions and Dependencies
 
-[Click here to return to the summary](#Summary)
 
 ## Product Features
 
-[Click here to return to the summary](#Summary)
 
 ## Bibliographic references
 
-[Click here to return to the summary](#Summary)
