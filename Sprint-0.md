@@ -23,7 +23,7 @@ These sprint focus was to have a better view of the project, writing requirement
 
 |Negative aspects |Motive| How to improve|
 |-----------------|-----|---------|
-|Not finishing vision document |Lack of commitment |Better communication and commitment|
+|Finishing vision document on drive but not translating and putting to our wiki|Lack of commitment and communication |Better communication and commitment|
 
 
 # 2. Results:
