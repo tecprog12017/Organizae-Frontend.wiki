@@ -12,3 +12,9 @@
 * [Style sheet](https://github.com/tecprog12017/Organizae-Frontend/wiki/Style-Sheet)
 * [Git Policy](https://github.com/tecprog12017/Organizae-Frontend/wiki/Git-Policy)
 
+
+# Sprints
+
+* [Sprint 0](https://github.com/tecprog12017/Organizae-Frontend/wiki/Sprint-0)
+* [Sprint 1](https://github.com/tecprog12017/Organizae-Frontend/wiki/Sprint-1)
+
