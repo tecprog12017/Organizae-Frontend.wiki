@@ -8,6 +8,7 @@
 | 1.3 | 01/04/2017 | Matheus Joranhezon | Grammatical revision |
 | 1.4 | 01/04/2017 | Matheus Joranhezon | Adding user summary and user environment |
 | 1.5 | 01/04/2017 | Matheus Joranhezon | Adding product features and assumptions |
+| 1.6 | 01/04/2017 | Fabíola Fleury | Adding product Alternatives and Competition |
 ------------------------------------
 
 ## Summary
@@ -61,6 +62,7 @@
 
 ## Alternatives and Competition
 
+There are lots of apps like ZeroPaper, Pai, Gestão Plus and many others, but each one of them focus only in one aspect of managing an enterprise. In addition, some bring informations that aren't intuitive, making it difficult for users who just started their business to interprete data that they bring.
 
 ## Product Outlook
 
