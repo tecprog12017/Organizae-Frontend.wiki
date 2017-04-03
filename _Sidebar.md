@@ -11,7 +11,7 @@
 
 * [Style sheet](https://github.com/tecprog12017/Organizae-Frontend/wiki/Style-Sheet)
 * [Git Policy](https://github.com/tecprog12017/Organizae-Frontend/wiki/Git-Policy)
-
+* [Testing with Jasmine](https://github.com/tecprog12017/Organizae-Frontend/wiki/Testing-with-Jasmine)
 
 # Sprints
 
