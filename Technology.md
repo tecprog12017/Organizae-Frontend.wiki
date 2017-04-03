@@ -6,6 +6,7 @@
 | 1.3 | 27/03/2017 | Renata Francelino | Adding descriptions tools |
 | 1.4 | 28/03/2017 | Luis Gustavo | Adding descriptions tools |
 | 1.5 | 28/03/2017 | Fabíola Malta | Adding testing and static tools |
+| 1.6 | 03/04/2017 | Luis Gustavo | Adding integration tool |
 -------------------------------------------------------------------------
 
 ## 1. Introduction
@@ -77,6 +78,12 @@ Mocha is a test framework used for nodejs.
 ![Jasmine](https://jasmine.github.io/images/jasmine-horizontal-small.png)
 
 Jasmine is a test framework used for Angular 2.
+
+## 3.10 Travis CI
+
+![Travis](https://www.freebsdnews.com/wp-content/uploads/Travis-CI-logo.jpg)
+
+Travis CI will be used to test and deploy our synchronized repositories.
 
 ## Reference pages
 
