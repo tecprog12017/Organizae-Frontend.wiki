@@ -9,7 +9,7 @@
 | 1.4 | 01/04/2017 | Matheus Joranhezon | Adding user summary and user environment |
 | 1.5 | 01/04/2017 | Matheus Joranhezon | Adding product features and assumptions |
 | 1.6 | 01/04/2017 | Fabíola Fleury | Adding product Alternatives and Competition |
-| 1.7 | 04/04/2017 | Vitor Menezes | Revision |
+| 1.7 | 04/04/2017 | Vitor Menezes | Review |
 ------------------------------------
 
 ## Summary
