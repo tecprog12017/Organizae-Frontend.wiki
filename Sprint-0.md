@@ -3,7 +3,7 @@ This sprint's focus was to have a better view of the project, writing requiremen
 
 ## 1.1. Backlog
 
-| TS (Technical Story) | Story | Pontuation |
+| TS (Technical Story) | Story | Points |
 |----------------------|----------|-----------|
 | #1 | As a developer, I want to configure the database so that our project can flow. | 1  |
 | #2 | As a developer, I want to configure our SDK so that we can an emulation.  | 4  |
@@ -15,7 +15,7 @@ This sprint's focus was to have a better view of the project, writing requiremen
 
 ![Knowledge Board](https://raw.githubusercontent.com/wiki/tecprog12017/Organizae-Frontend/images/KnowledgeBoard0.png) 
 
-## 1.3. Restrospective
+## 1.3. Retrospective
 | Positive Aspects |
 |------------------|
 | Better view at our project | 
