@@ -2,16 +2,17 @@
 
 | Version | Date | Author | Edition Reason |
 | ------ | ---- | ------ | ---------------- |
-| 1.0 | 20/03/2017 | Hugo Neves de Carvalho | Creating the enviroment setting |
+| 1.0 | 20/03/2017 | Hugo Neves de Carvalho | Creating the environment setup |
 | 1.1 | 21/03/2017 | Matheus Joranhezon | English Translation |
 | 1.2 | 22/03/2017 | Matheus Joranhezon | Adding MongoDB |
 | 1.3 | 25/03/2017 | Hugo Neves de Carvalho | Adding Android SDK |
+| 1.4 | 04/04/2017 | Vitor Gomes de Menezes | Revision
 ------------------------------------
 
 
 ## 1. Node.js Installation
 
-We will start the setting by installing the Node.js with the __v6.10.0__ version.  
+We will start by installing Node.js with the __v6.10.0__ version.  
 To install __NodeJS__, insert the following commands on the terminal:
 ```
 $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
@@ -35,7 +36,7 @@ Insert the following command on your terminal:
 $ sudo npm install -g ionic cordova
 ```
   
-After the successfull installation, verify if you have the following versions:
+After the successful installation, verify if you have the following versions:
 ```
 $ ionic -v
 2.2.1
@@ -44,11 +45,11 @@ $ cordova -v
 6.5.0
 ```
 
-__The setting is now finished!__
+__The setup is now finished!__
 
 ## 3. Testing the installation
 
-We will now create an app test to check if the installation was really successfull. First, create the project with the following command: 
+We will now create an app test to check if the installation was really successful. First, create the project with the following command: 
 ```
 $ ionic start Test1 --v2
 ```
@@ -59,7 +60,7 @@ $ cd Test1
 $ ionic serve
 ```
   
-To check your succesfull setting open your browser and navigate to: http://localhost:8100/. You will now see a default layout.
+To check your successful setup open your browser and navigate to: http://localhost:8100/. You will now see a default layout.
 
 ## 4. Installing MongoDB
 
@@ -125,7 +126,7 @@ Android SDK is responsible to provide for ionic the dependencies to build an and
 
 We are going to use the most recent version of SDK. The download is available [here](https://developer.android.com/studio/index.html) (at the end of page).
 
-After download completes, open your terminal bash and unzip the file.
+After the download is complete, open your terminal bash and unzip the file.
 ```
 $ unzip tools_r25.2.3-linux.zip 
 ```
@@ -138,12 +139,12 @@ $ ./android
 
 ## 5.2. Configuration of Android SDK
 
-Now, the window of Android SDK manager will appear to you. This manager helps us controlling the versions of Android Operational system (S.O.), here in SDK known as API, that the project needs. The S.O. requirements are:  
+Now, the window of Android SDK manager will appear to you. This manager helps us control the versions of Android Operational system (S.O.), here in SDK known as API, that the project needs. The S.O. requirements are:  
 __Android 4.1.2__- minimum version  
 __Android 5.1.1__- target version  
 __Android 7.1.1__- most recent version  
 
-To decided those versions, we take data from [here](https://developer.android.com/about/dashboards/index.html).
+To decide those versions, we took data from [here](https://developer.android.com/about/dashboards/index.html).
 
 So, now you should select the right packages at SDK manager. They are:  
 __Tools__  
@@ -168,9 +169,9 @@ Android 4.1.2 (API 16)
 SDK Platform 16  
 [[images/API16SDKExamples.png]]
 
-After select the right ones, hit the button *Install N packages* (N is total number of packages to install). Accept licenses and wait until the process ends.
+After selecting the right ones, hit the button *Install N packages* (N is total number of packages to install). Accept licenses and wait until the process ends.
 
-If you got sucess in this part, now you should setup an enviroment variable at your bashrc file.
+If you got sucess in this part, now you should setup an environment variable at your bashrc file.
 
 ```
 export ANDROID_HOME=<folder where you unziped android sdk>
@@ -207,4 +208,4 @@ If those two steps runned without issues, plug your android device into your com
 $ ionic run android
 ```
 
-Wait and see, the app that you create is now running at your device.
+Wait and see, the app you created is now running at your device.
