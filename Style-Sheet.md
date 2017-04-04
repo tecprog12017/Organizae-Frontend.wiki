@@ -11,6 +11,7 @@
 | 1.6 | 21/03/2017 | Fabíola Malta | English Translation |
 | 1.7 | 22/03/2017 | Luis Gustavo | Review and English Translation |
 | 1.8 | 22/03/2017 | Luis Gustavo | Finishing translating |
+| 1.9 | 04/04/2017 | Vitor Menezes | Review |
 ------------------------------------
 
 ## Summary
@@ -30,18 +31,18 @@
 
   It was defined during our [meeting](https://github.com/tecprog12017/Organizae-Frontend/wiki/Ata-de-Reuniao-17-03-2017) which happened on 17th march that the following patterns would be followed in the project, being  our code typescript or javascript:
 
-* **2.1.1** Two indents spaces;
-* **2.1.2** On function indentation, bracket must be open after one white space from parenthesis and there must be a white space between function name and parethesis;
+* **2.1.1** Two-space indents;
+* **2.1.2** On function indentation, bracket must be open after one white space from parentheses and there must be a white space between function name and parentheses;
 * **2.1.3** There must be a white line separating methods;
-* **2.1.4** There must be a comment a line before a method declaration.
-* **2.1.5** It should be used lower camel case for variables and methods names.
-* **2.1.6** It should be used upper camel case for classes names.
-* **2.1.7** Constants must be represented with sufix  _const_.
+* **2.1.4** There must be a comment a line before a method declaration;
+* **2.1.5** It should be used lower camel case for variables and methods names;
+* **2.1.6** It should be used upper camel case for classes names;
+* **2.1.7** Constants must be represented with suffix  _const_.
 
   - Example: [[images/CommentLineExample.png]]
 
 * **2.1.8** There is a limit of 80 characters per code line;
-* **2.1.8** It should be used single quotes unless its a JSON being written. For example:
+* **2.1.8** It should be used single quotes unless it's a JSON being written. For example:
     
     var foo = 'bar'; **Correct**
 
@@ -50,7 +51,7 @@
 
 ## 2.2 Typescript Patterns
 
- It was defined by team members that it will be applied Typescript patterns sugested by [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html) framework, since it's our project framework. The following patterns should be used and respected.
+ It was defined by team members that it will be applied Typescript patterns suggested by [Angular](https://angular.io/docs/ts/latest/guide/style-guide.html) framework, since it's our project framework. The following patterns should be used and respected.
 
 ### Rule of One
 
@@ -147,13 +148,13 @@ function getHeroes(): Promise<Hero[]> {
 
 ### Name Convention
 
-* **2.2.3** Using a pattern to name files, in a way that it must be defined first its name and after its type. Besides that, it must be used meaningful names for each file.
+* **2.2.3** Using a pattern to name files, in a way that it must be defined first its name and then its type. Besides that, it must be used meaningful names for each file.
   - Example: File for login components would be login.component.ts
 
 * **2.2.4** Define file name using dots and traces, in a way that traces separate words in name and dots separate name and type.
   - Example: register-account.service.ts
 
-* **2.2.5** Components must be named in Angulars patterns, creating all kinds of components only when extremely required.
+* **2.2.5** Components must be named in Angular's patterns, creating all kinds of components only when extremely required.
 
 * **2.2.6** Using meaningful names for the instanced classes in the file, using upper camel case and reusing the name of the file for the class.
   - Example: The file student.component.ts would have the class StudentComponent.
@@ -169,22 +170,22 @@ function getHeroes(): Promise<Hero[]> {
 * **2.2.10** Using the same name of the files for the test file, only adding the suffix spec after the name of the file.
   - Example: The file student.component.ts would have the test file student.component.spec.ts.
 
-* **2.2.11** Using the suffix module to files that has Ng Module. Besides that, to route files should be added the suffix ''-routing''.
+* **2.2.11** Using the suffix module to files that has Ng Module. Besides that, to route files it should be added the suffix ''-routing''.
   - Example: Route File would be heroes-routing.module.ts and the standard would be heroes.module.ts.
 
 ### Folder convention
 
-* **2.2.12** Creting folders with meaningful names for the features, in lower camel case.
+* **2.2.12** Creating folders with meaningful names for the features, in lower camel case.
   - Example: To the files referring to login system, should be created the Login folder.
 
-* **2.2.13** Organizing files in folders that refer to such functionality.
-  - Example: The files referring to loginmust belong to Login folder.
+* **2.2.13** Organize files in folders that refer to such functionality.
+  - Example: The files which refer to login must belong to the Login folder.
 
 * **2.2.14** Every component must have it's own folder, in order to organize and improve understanding of the relationship between files.
 
 ### Component convention
 
-* **2.2.14** Every component must have a selector selector, in order to facilitate the call of such template in another component.
+* **2.2.14** Every component must have a selector, in order to facilitate the call of such template in another component.
 
 * **2.2.15** Every component must have an html file with the same name as it, in order to locate the style that such component should follow.
   - Example: The component hero.component.ts must have a corresponding component called hero.component.html
