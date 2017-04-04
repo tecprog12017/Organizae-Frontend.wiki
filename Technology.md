@@ -1,8 +1,8 @@
 | Version | Date | Author | Reason of Edition |
 | ------- | ---- | ------ | -------------- |
 | 1.0 | 20/03/2017 | Matheus Joranhezon | Creating page |
-| 1.1 | 20/03/2017 | Fabíola Malta | Revision |
-| 1.2 | 21/03/2017 | Vitor Menezes | Revision |
+| 1.1 | 20/03/2017 | Fabíola Malta | Review |
+| 1.2 | 21/03/2017 | Vitor Menezes | Review |
 | 1.3 | 27/03/2017 | Renata Francelino | Adding descriptions tools |
 | 1.4 | 28/03/2017 | Luis Gustavo | Adding descriptions tools |
 | 1.5 | 28/03/2017 | Fabíola Malta | Adding testing and static tools |
