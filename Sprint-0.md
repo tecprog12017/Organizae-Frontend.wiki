@@ -1,5 +1,5 @@
 # 1. Sprint planning
-These sprint focus was to have a better view of the project, writing requirements and documents, and also configure development issues.
+This sprint's focus was to have a better view of the project, writing requirements and documents, and also to configure development issues.
 
 ## 1.1. Backlog
 
@@ -23,7 +23,7 @@ These sprint focus was to have a better view of the project, writing requirement
 
 |Negative aspects |Motive| How to improve|
 |-----------------|-----|---------|
-|Finishing vision document on drive but not translating and putting to our wiki|Lack of commitment and communication |Better communication and commitment|
+|Finishing vision document on Google Drive™ but not translating it and putting it up to our wiki|Lack of commitment and communication |Better communication and commitment|
 
 
 # 2. Results:
