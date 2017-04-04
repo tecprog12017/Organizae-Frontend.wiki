@@ -6,7 +6,7 @@
 | 1.1 | 21/03/2017 | Matheus Joranhezon | English Translation |
 | 1.2 | 22/03/2017 | Matheus Joranhezon | Adding MongoDB |
 | 1.3 | 25/03/2017 | Hugo Neves de Carvalho | Adding Android SDK |
-| 1.4 | 04/04/2017 | Vitor Gomes de Menezes | Revision
+| 1.4 | 04/04/2017 | Vitor Menezes | Review |
 ------------------------------------
 
 
