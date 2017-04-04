@@ -3,7 +3,7 @@ This sprint's focus was to start to develop and configure continuous integration
 
 ## 1.1. Backlog
 
-| TS (Technical Story) | Story | Pontuation |
+| TS (Technical Story) | Story | Points |
 |----------------------|----------|-----------|
 | #1 | As a developer, I want to configure CI so that software integration is made easier. |  4 |
 | #2 | As developer, I want to configure codeclimate integration so that I can analyze static aspects of the code.  | 4  |
