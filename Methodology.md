@@ -1,7 +1,7 @@
 | Version | Date | Author | Reason of Edition |
 | ------- | ---- | ------ | -------------- |
 | 1.0 | 20/03/2017 | Matheus Joranhezon | Creating page |
-| 1.1 | 21/03/2017 | Vitor Menezes | Revision |
+| 1.1 | 21/03/2017 | Vitor Menezes | Review |
 
 ## 1 - Introduction
 
