@@ -1,7 +1,7 @@
 # Documents
 
 * [Meetings](https://github.com/tecprog12017/Organizae-Frontend/wiki/Meetings)
-* [Environment Setting](https://github.com/tecprog12017/Organizae-Frontend/wiki/Enviroment-Setting)
+* [Environment Settup](https://github.com/tecprog12017/Organizae-Frontend/wiki/Environment-Setup)
 * [Methodology](https://github.com/tecprog12017/Organizae-Frontend/wiki/Methodology)
 * [Technology](https://github.com/tecprog12017/Organizae-Frontend/wiki/Technology)
 * [Vision document](https://github.com/tecprog12017/Organizae-Frontend/wiki/Vision-Document)
