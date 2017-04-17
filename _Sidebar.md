@@ -17,4 +17,4 @@
 
 * [Sprint 0](https://github.com/tecprog12017/Organizae-Frontend/wiki/Sprint-0)
 * [Sprint 1](https://github.com/tecprog12017/Organizae-Frontend/wiki/Sprint-1)
-
+* [Sprint 2](https://github.com/tecprog12017/Organizae-Frontend/wiki/Sprint-2)
