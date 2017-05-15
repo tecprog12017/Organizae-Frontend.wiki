@@ -22,7 +22,7 @@ This sprint's focus was to provide some user stories to our system.
 **After**
 
 
-
+![Knowledge Board Sprint 3](images/KnowledgeBoard3.png)
 ## 1.3. Retrospective
 | Positive Aspects |
 |------------------|
