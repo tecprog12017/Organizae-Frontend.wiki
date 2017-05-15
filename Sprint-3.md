@@ -9,8 +9,7 @@ This sprint's focus was to provide some user stories to our system.
 | #2 | As a user, I want to be able to delete my account and my informations from system. |  8 | Luis and Vitor  |
 | #3 | As a user, I want to create an enterprise so that i can manage it using the platform. | 13 | Fabíola, Matheus and Renata|
 | #4 | As a user, I want to edit my account to update my profile. | 2 | Hugo and Luis  |
-| #5 | As a user, I want to log out so that i can restrict my permissions.  | 3 | Fabíola and Matheus|
-| **Total** |   | **34** |
+| **Total** |   | **31** |
 
 ## 1.2. Knowledge Board
 
